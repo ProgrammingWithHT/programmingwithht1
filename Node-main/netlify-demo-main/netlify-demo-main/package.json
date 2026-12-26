@@ -12,8 +12,8 @@
   "dependencies": {
     "express": "^4.17.1",
     "fs": "^0.0.1-security",
-    "mongoose": "^7.0.0",
-    "netlify-cli": "^12.7.2",
+    "mongoose": "^7.8.14",
+    "netlify-cli": "^27.33.0",
     "netlify-lambda": "^2.0.15",
     "serverless-http": "^2.7.0"
   }
